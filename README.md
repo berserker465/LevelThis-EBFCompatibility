@@ -91,3 +91,9 @@ This is an independent compatibility mod and is not affiliated with the authors 
 ## License
 
 The compatibility patch is licensed under the [MIT License](LICENSE). The license applies only to this project's own code and files, not to the required mods or game.
+
+## AI Disclosure
+
+This mod was developed with the assistance of ChatGPT, which contributed to troubleshooting, implementation and documentation.
+
+The patch was compiled and tested by the maintainer in RimWorld 1.7.
