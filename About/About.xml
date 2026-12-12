@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Level This! - EBF Compatibility Patch</name>
+  <author>berserker465</author>
+  <packageId>berserker465.levelthis.ebfcompatibility</packageId>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <description>Fixes the body part HP calculation when Level This! (Continued) and Elite Bionics Framework are used together. The original mods are required and are not included. Health levelling and the existing injury calculation are unchanged.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>dingzhen.levelthis</packageId>
+      <displayName>Level This! (Continued)</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3443626025</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>V1024.EBFramework</packageId>
+      <displayName>Elite Bionics Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/1665403571</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>dingzhen.levelthis</li>
+    <li>V1024.EBFramework</li>
+  </loadAfter>
+</ModMetaData>

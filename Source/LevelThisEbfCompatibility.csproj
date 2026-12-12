@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LevelThisEbfCompatibility</AssemblyName>
+    <RootNamespace>LevelThisEbfCompatibility</RootNamespace>
+    <OutputPath>../1.7/Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RimWorldPath Condition="'$(RimWorldPath)' == ''">$(LT_RIMWORLD)</RimWorldPath>
+    <HarmonyPath Condition="'$(HarmonyPath)' == ''">$(LT_HARMONY)</HarmonyPath>
+    <RimWorldPath Condition="'$(RimWorldPath)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldPath>
+    <HarmonyPath Condition="'$(HarmonyPath)' == ''">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldPath)/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs" Condition="Exists('$(RimWorldPath)/UnityStubs.dll')">
+      <HintPath>$(RimWorldPath)/UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith" Condition="Exists('$(RimWorldPath)/Waylith.dll')">
+      <HintPath>$(RimWorldPath)/Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith.UnityCompat" Condition="Exists('$(RimWorldPath)/Waylith.UnityCompat.dll')">
+      <HintPath>$(RimWorldPath)/Waylith.UnityCompat.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyPath)</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(RimWorldPath)/Assembly-CSharp.dll')" Text="RimWorld Assembly-CSharp.dll not found. Set LT_RIMWORLD." />
+    <Error Condition="!Exists('$(HarmonyPath)')" Text="Harmony DLL not found. Set LT_HARMONY." />
+  </Target>
+</Project>

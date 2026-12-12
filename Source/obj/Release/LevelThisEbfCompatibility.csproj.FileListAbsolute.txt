@@ -1,0 +1,9 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\1.7\Assemblies\LevelThisEbfCompatibility.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\LevelThisEbfCompatibility.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\LevelThisEbfCompatibility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\LevelThisEbfCompatibility.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\LevelThisEbfCompatibility.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\LevelThisEbfCompatibility.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\LevelThisEbfCompatibility.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\refint\LevelThisEbfCompatibility.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LevelThis-EBFCompatibility\Source\obj\Release\ref\LevelThisEbfCompatibility.dll
