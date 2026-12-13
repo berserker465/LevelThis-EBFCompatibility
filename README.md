@@ -10,6 +10,15 @@ This patch redirects that maximum-HP lookup to EBF's public API. The original he
 
 Neither required mod is bundled or modified.
 
+## Configurable XP Ceiling
+
+An optional maximum XP requirement per level can be configured through the compatibility patch's own mod settings.
+
+- Applies to both Simple and Compound Levelling.
+- Uses an absolute ceiling regardless of species or base health scale.
+- Does not affect HP growth.
+- Set to 0 to disable the ceiling and retain the original behaviour.
+
 ## Requirements
 
 - RimWorld 1.7
