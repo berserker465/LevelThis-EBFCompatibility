@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 — 13/12/2026
+
+- Added a configurable maximum XP requirement per level.
+- Supports both Simple and Compound Levelling.
+- The XP ceiling applies equally to all pawns, regardless of species.
+- Disabled by default to preserve the original levelling behaviour.
+
 ## 1.0.0 — 12/12/2026
 
 - Initial standalone release for RimWorld 1.7.
