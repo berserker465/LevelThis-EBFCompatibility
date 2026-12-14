@@ -3,7 +3,7 @@
   <name>Level This! - EBF Compatibility Patch</name>
   <author>berserker465</author>
   <packageId>berserker465.levelthis.ebfcompatibility</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.0</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.1</modVersion>
   <description>Fixes the body part HP calculation when Level This! (Continued) and Elite Bionics Framework are used together. The original mods are required and are not included. Health levelling and the existing injury calculation are unchanged. Includes an optional, configurable XP requirement ceiling for both health levelling modes. Disabled by default.  </description>
   <supportedVersions>
     <li>1.7</li>
